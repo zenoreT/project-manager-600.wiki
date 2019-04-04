@@ -7,7 +7,7 @@
    * Maven,
    * Git
 ### 2. Wymagania funkcjonalne:
-   * Dynamiczne tworzenie bazy danych na podstawie dostarczonych klas (modeli/encji) Javowych,
+   * [[Dynamiczne tworzenie bazy danych na podstawie dostarczonych klas (modeli/encji) Javowych,|Baza danych]]
    * Logowanie,
    * Rejestracja,
    * Autoryzacja,
