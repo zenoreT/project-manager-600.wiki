@@ -8,9 +8,7 @@
    * Git
 ### 2. Wymagania funkcjonalne:
    * [[Dynamiczne tworzenie bazy danych na podstawie dostarczonych klas (modeli/encji) Javowych,|Baza danych]]
-   * [[Logowanie,|Logowanie, rejestracja oraz autoryzacja]]
-   * [[Rejestracja,|Logowanie, rejestracja oraz autoryzacja]]
-   * [[Autoryzacja,|Logowanie, rejestracja oraz autoryzacja]]
+   * [[Logowanie, rejestracja oraz autoryzacja,|Logowanie, rejestracja oraz autoryzacja]]
    * Walidacja wprowadzanych danych do formularzy zarówno po stronie klienta jak i serwera,
    * Przegląd wszystkich zadań,
    * Dodawanie nowych zadań, edycja oraz usuwanie i archiwizacja istniejących,
